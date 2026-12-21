@@ -1,22 +1,37 @@
-import json
-from datetime import datetime, timezone
+name: Update SmartKoszyk Prices
 
-PRICES_FILE = "prices.json"
+on:
+  schedule:
+    # Запуск каждый день в 06:00 UTC
+    - cron: "0 6 * * *"
+  workflow_dispatch: # Кнопка для ручного запуска в любое время
 
-def load_prices():
-    with open(PRICES_FILE, "r", encoding="utf-8") as f:
-        return json.load(f)
+permissions:
+  contents: write
 
-def save_prices(data):
-    data["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    with open(PRICES_FILE, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-def fetch_promo_updates(current_items):
-    return current_items
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
 
-if __name__ == "__main__":
-    data = load_prices()
-    data["items"] = fetch_promo_updates(data["items"])
-    save_prices(data)
-    print(f"Prices updated: {data['updated_at']}")
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+
+      - name: Run price updater
+        run: python update_prices.py
+
+      - name: Commit and push if changed
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add prices.json
+          git diff --staged --quiet || git commit -m "chore: auto-update prices.json"
+          git push
+
