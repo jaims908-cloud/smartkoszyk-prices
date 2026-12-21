@@ -1,15 +1,50 @@
 {
   "updated_at": "2026-12-21",
   "currency": "PLN",
-  "stores": ["Biedronka", "Lidl"],
+  "stores": [
+    "Biedronka",
+    "Lidl"
+  ],
   "items": {
-    "chicken_breast": { "Biedronka": 21.99, "Lidl": 22.49, "unit": "kg" },
-    "eggs": { "Biedronka": 9.99, "Lidl": 10.49, "unit": "10 szt." },
-    "buckwheat": { "Biedronka": 4.99, "Lidl": 5.29, "unit": "400g" },
-    "oats": { "Biedronka": 3.49, "Lidl": 3.29, "unit": "500g" },
-    "milk": { "Biedronka": 3.49, "Lidl": 3.39, "unit": "1L" },
-    "broccoli": { "Biedronka": 5.99, "Lidl": 5.49, "unit": "szt." },
-    "tomatoes": { "Biedronka": 9.99, "Lidl": 10.99, "unit": "kg" },
-    "greek_yogurt": { "Biedronka": 4.49, "Lidl": 4.29, "unit": "400g" }
+    "chicken_breast": {
+      "Biedronka": 21.99,
+      "Lidl": 22.49,
+      "unit": "kg"
+    },
+    "eggs": {
+      "Biedronka": 9.99,
+      "Lidl": 10.49,
+      "unit": "10 szt."
+    },
+    "buckwheat": {
+      "Biedronka": 4.99,
+      "Lidl": 5.29,
+      "unit": "400g"
+    },
+    "oats": {
+      "Biedronka": 3.49,
+      "Lidl": 3.29,
+      "unit": "500g"
+    },
+    "milk": {
+      "Biedronka": 3.49,
+      "Lidl": 3.39,
+      "unit": "1L"
+    },
+    "broccoli": {
+      "Biedronka": 5.99,
+      "Lidl": 5.49,
+      "unit": "szt."
+    },
+    "tomatoes": {
+      "Biedronka": 9.99,
+      "Lidl": 10.99,
+      "unit": "kg"
+    },
+    "greek_yogurt": {
+      "Biedronka": 4.49,
+      "Lidl": 4.29,
+      "unit": "400g"
+    }
   }
 }
