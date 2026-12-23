@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-23",
   "categories": {
     "vegetables": [
       "potatoes",
@@ -75,72 +75,378 @@
     ]
   },
   "prices": {
-    "potatoes": { "biedronka": 0.99, "lidl": 1.99, "auchan": 0.98, "unit": "kg" },
-    "onion": { "biedronka": 2.49, "lidl": 3.99, "auchan": 2.18, "unit": "kg" },
-    "carrot": { "biedronka": 2.99, "lidl": 2.99, "auchan": 2.79, "unit": "kg" },
-    "wloszczyzna": { "biedronka": 5.99, "lidl": 8.99, "auchan": 3.98, "unit": "opak." },
-    "broccoli": { "biedronka": 5.99, "lidl": 5.49, "auchan": 6.19, "unit": "szt." },
-    "tomatoes": { "biedronka": 9.99, "lidl": 10.99, "auchan": 9.49, "unit": "kg" },
-    "cucumber": { "biedronka": 7.99, "lidl": 7.49, "auchan": 7.99, "unit": "kg" },
-    "bell_pepper": { "biedronka": 12.99, "lidl": 12.99, "auchan": 13.49, "unit": "kg" },
-    "garlic": { "biedronka": 2.49, "lidl": 2.49, "auchan": 2.39, "unit": "szt." },
-    "cabbage_white": { "biedronka": 3.49, "lidl": 3.49, "auchan": 3.29, "unit": "kg" },
-    "sauerkraut": { "biedronka": 4.49, "lidl": 4.99, "auchan": 3.65, "unit": "kg" },
-    "spinach": { "biedronka": 5.99, "lidl": 5.99, "auchan": 5.99, "unit": "200g" },
-    "mushrooms_champignon": { "biedronka": 7.99, "lidl": 7.49, "auchan": 7.99, "unit": "500g" },
-    "peas_canned": { "biedronka": 3.19, "lidl": 3.29, "auchan": 2.54, "unit": "400g" },
-    "corn_canned": { "biedronka": 3.49, "lidl": 3.49, "auchan": 2.88, "unit": "400g" },
-    "pickles_jar": { "biedronka": 5.99, "lidl": 5.19, "auchan": 5.18, "unit": "400g" },
-
-    "bananas": { "biedronka": 6.99, "lidl": 6.99, "auchan": 7.29, "unit": "kg" },
-    "apples": { "biedronka": 4.49, "lidl": 4.29, "auchan": 4.69, "unit": "kg" },
-    "mandarins": { "biedronka": 4.99, "lidl": 4.99, "auchan": 2.98, "unit": "kg" },
-    "oranges": { "biedronka": 5.99, "lidl": 5.99, "auchan": 5.49, "unit": "kg" },
-    "lemons": { "biedronka": 8.99, "lidl": 8.99, "auchan": 8.49, "unit": "kg" },
-    "grapes": { "biedronka": 13.99, "lidl": 13.99, "auchan": 12.99, "unit": "500g" },
-    "avocado": { "biedronka": 4.99, "lidl": 4.99, "auchan": 5.29, "unit": "szt." },
-    "kiwi": { "biedronka": 1.69, "lidl": 1.69, "auchan": 1.59, "unit": "szt." },
-    "strawberries_frozen": { "biedronka": 10.99, "lidl": 10.99, "auchan": 11.49, "unit": "450g" },
-
-    "milk": { "biedronka": 3.49, "lidl": 2.29, "auchan": 2.24, "unit": "1L" },
-    "milk_lactose_free": { "biedronka": 4.49, "lidl": 4.39, "auchan": 4.88, "unit": "1L" },
-    "butter": { "biedronka": 4.99, "lidl": 4.99, "auchan": 3.74, "unit": "200g" },
-    "eggs_10": { "biedronka": 10.99, "lidl": 10.49, "auchan": 11.48, "unit": "10 szt." },
-    "eggs_20": { "biedronka": 14.99, "lidl": 16.99, "auchan": 14.98, "unit": "20 szt." },
-    "greek_yogurt": { "biedronka": 4.49, "lidl": 4.29, "auchan": 4.38, "unit": "400g" },
-    "skyr": { "biedronka": 2.99, "lidl": 2.89, "auchan": 3.19, "unit": "150g" },
-    "twarog": { "biedronka": 4.29, "lidl": 4.19, "auchan": 4.59, "unit": "250g" },
-    "twarog_sernikowy": { "biedronka": 8.99, "lidl": 9.79, "auchan": 6.95, "unit": "1kg" },
-    "cheese_gouda": { "biedronka": 8.99, "lidl": 8.49, "auchan": 9.49, "unit": "250g" },
-    "cheese_mozzarella": { "biedronka": 3.99, "lidl": 3.79, "auchan": 4.19, "unit": "125g" },
-    "kefir": { "biedronka": 2.99, "lidl": 2.89, "auchan": 3.09, "unit": "400g" },
-    "cream_18": { "biedronka": 3.89, "lidl": 3.79, "auchan": 3.99, "unit": "330g" },
-
-    "milka100": { "biedronka": 5.59, "lidl": 5.49, "auchan": 5.79, "unit": "100g" },
-    "wedel100": { "biedronka": 5.99, "lidl": 5.99, "auchan": 6.19, "unit": "100g" },
-    "chocolate_nuts": { "biedronka": 6.49, "lidl": 6.29, "auchan": 6.19, "unit": "100g" },
-    "haribo85": { "biedronka": 3.38, "lidl": 3.39, "auchan": 3.59, "unit": "85g" },
-    "haribo240": { "biedronka": 7.49, "lidl": 7.49, "auchan": 7.99, "unit": "240g" },
-    "cookies_butter": { "biedronka": 4.99, "lidl": 4.99, "auchan": 5.29, "unit": "200g" },
-    "wafer_bars": { "biedronka": 6.99, "lidl": 6.79, "auchan": 7.19, "unit": "opak." },
-    "ice_cream_tub": { "biedronka": 14.99, "lidl": 14.99, "auchan": 15.99, "unit": "900ml" },
-    "honey_400": { "biedronka": 7.99, "lidl": 8.40, "auchan": 6.59, "unit": "400g" },
-    "poppy_mass_850": { "biedronka": 7.99, "lidl": 8.99, "auchan": 6.98, "unit": "850g" },
-
-    "pierogi_ruskie": { "biedronka": 7.99, "lidl": 7.99, "auchan": 8.49, "unit": "400g" },
-    "pierogi_meat": { "biedronka": 8.49, "lidl": 8.49, "auchan": 8.99, "unit": "400g" },
-    "pizza_frozen": { "biedronka": 10.99, "lidl": 10.49, "auchan": 11.49, "unit": "szt." },
-    "lasagna_ready": { "biedronka": 11.99, "lidl": 11.49, "auchan": 12.49, "unit": "400g" },
-    "barszcz_1l": { "biedronka": 6.99, "lidl": 7.99, "auchan": 6.98, "unit": "1L" },
-    "zurek_ready": { "biedronka": 6.49, "lidl": 6.49, "auchan": 6.79, "unit": "500ml" },
-    "vifon70": { "biedronka": 2.09, "lidl": 2.19, "auchan": 2.29, "unit": "70g" },
-    "vifonKimchi": { "biedronka": 3.49, "lidl": 3.59, "auchan": 3.69, "unit": "75g" },
-    "amino60": { "biedronka": 2.89, "lidl": 2.99, "auchan": 2.99, "unit": "60g" },
-    "knorr61": { "biedronka": 3.38, "lidl": 3.49, "auchan": 3.59, "unit": "61g" },
-    "nongshim112": { "biedronka": 7.28, "lidl": 7.49, "auchan": 7.69, "unit": "112g" },
-    "tuna_can": { "biedronka": 6.49, "lidl": 6.29, "auchan": 6.89, "unit": "170g" },
-    "hummus": { "biedronka": 6.99, "lidl": 6.79, "auchan": 7.29, "unit": "200g" },
-    "puff_pastry": { "biedronka": 5.49, "lidl": 5.29, "auchan": 5.69, "unit": "275g" }
+    "potatoes": {
+      "biedronka": 0.99,
+      "lidl": 1.99,
+      "auchan": 0.98,
+      "unit": "kg"
+    },
+    "onion": {
+      "biedronka": 2.49,
+      "lidl": 3.99,
+      "auchan": 2.18,
+      "unit": "kg"
+    },
+    "carrot": {
+      "biedronka": 2.99,
+      "lidl": 2.99,
+      "auchan": 2.79,
+      "unit": "kg"
+    },
+    "wloszczyzna": {
+      "biedronka": 5.99,
+      "lidl": 8.99,
+      "auchan": 3.98,
+      "unit": "opak."
+    },
+    "broccoli": {
+      "biedronka": 5.99,
+      "lidl": 5.49,
+      "auchan": 6.19,
+      "unit": "szt."
+    },
+    "tomatoes": {
+      "biedronka": 9.99,
+      "lidl": 10.99,
+      "auchan": 9.49,
+      "unit": "kg"
+    },
+    "cucumber": {
+      "biedronka": 7.99,
+      "lidl": 7.49,
+      "auchan": 7.99,
+      "unit": "kg"
+    },
+    "bell_pepper": {
+      "biedronka": 12.99,
+      "lidl": 12.99,
+      "auchan": 13.49,
+      "unit": "kg"
+    },
+    "garlic": {
+      "biedronka": 2.49,
+      "lidl": 2.49,
+      "auchan": 2.39,
+      "unit": "szt."
+    },
+    "cabbage_white": {
+      "biedronka": 3.49,
+      "lidl": 3.49,
+      "auchan": 3.29,
+      "unit": "kg"
+    },
+    "sauerkraut": {
+      "biedronka": 4.49,
+      "lidl": 4.99,
+      "auchan": 3.65,
+      "unit": "kg"
+    },
+    "spinach": {
+      "biedronka": 5.99,
+      "lidl": 5.99,
+      "auchan": 5.99,
+      "unit": "200g"
+    },
+    "mushrooms_champignon": {
+      "biedronka": 7.99,
+      "lidl": 7.49,
+      "auchan": 7.99,
+      "unit": "500g"
+    },
+    "peas_canned": {
+      "biedronka": 3.19,
+      "lidl": 3.29,
+      "auchan": 2.54,
+      "unit": "400g"
+    },
+    "corn_canned": {
+      "biedronka": 3.49,
+      "lidl": 3.49,
+      "auchan": 2.88,
+      "unit": "400g"
+    },
+    "pickles_jar": {
+      "biedronka": 5.99,
+      "lidl": 5.19,
+      "auchan": 5.18,
+      "unit": "400g"
+    },
+    "bananas": {
+      "biedronka": 6.99,
+      "lidl": 6.99,
+      "auchan": 7.29,
+      "unit": "kg"
+    },
+    "apples": {
+      "biedronka": 4.49,
+      "lidl": 4.29,
+      "auchan": 4.69,
+      "unit": "kg"
+    },
+    "mandarins": {
+      "biedronka": 4.99,
+      "lidl": 4.99,
+      "auchan": 2.98,
+      "unit": "kg"
+    },
+    "oranges": {
+      "biedronka": 5.99,
+      "lidl": 5.99,
+      "auchan": 5.49,
+      "unit": "kg"
+    },
+    "lemons": {
+      "biedronka": 8.99,
+      "lidl": 8.99,
+      "auchan": 8.49,
+      "unit": "kg"
+    },
+    "grapes": {
+      "biedronka": 13.99,
+      "lidl": 13.99,
+      "auchan": 12.99,
+      "unit": "500g"
+    },
+    "avocado": {
+      "biedronka": 4.99,
+      "lidl": 4.99,
+      "auchan": 5.29,
+      "unit": "szt."
+    },
+    "kiwi": {
+      "biedronka": 1.69,
+      "lidl": 1.69,
+      "auchan": 1.59,
+      "unit": "szt."
+    },
+    "strawberries_frozen": {
+      "biedronka": 10.99,
+      "lidl": 10.99,
+      "auchan": 11.49,
+      "unit": "450g"
+    },
+    "milk": {
+      "biedronka": 3.49,
+      "lidl": 2.29,
+      "auchan": 2.24,
+      "unit": "1L"
+    },
+    "milk_lactose_free": {
+      "biedronka": 4.49,
+      "lidl": 4.39,
+      "auchan": 4.88,
+      "unit": "1L"
+    },
+    "butter": {
+      "biedronka": 4.99,
+      "lidl": 4.99,
+      "auchan": 3.74,
+      "unit": "200g"
+    },
+    "eggs_10": {
+      "biedronka": 10.99,
+      "lidl": 10.49,
+      "auchan": 11.48,
+      "unit": "10 szt."
+    },
+    "eggs_20": {
+      "biedronka": 14.99,
+      "lidl": 16.99,
+      "auchan": 14.98,
+      "unit": "20 szt."
+    },
+    "greek_yogurt": {
+      "biedronka": 4.49,
+      "lidl": 4.29,
+      "auchan": 4.38,
+      "unit": "400g"
+    },
+    "skyr": {
+      "biedronka": 2.99,
+      "lidl": 2.89,
+      "auchan": 3.19,
+      "unit": "150g"
+    },
+    "twarog": {
+      "biedronka": 4.29,
+      "lidl": 4.19,
+      "auchan": 4.59,
+      "unit": "250g"
+    },
+    "twarog_sernikowy": {
+      "biedronka": 8.99,
+      "lidl": 9.79,
+      "auchan": 6.95,
+      "unit": "1kg"
+    },
+    "cheese_gouda": {
+      "biedronka": 8.99,
+      "lidl": 8.49,
+      "auchan": 9.49,
+      "unit": "250g"
+    },
+    "cheese_mozzarella": {
+      "biedronka": 3.99,
+      "lidl": 3.79,
+      "auchan": 4.19,
+      "unit": "125g"
+    },
+    "kefir": {
+      "biedronka": 2.99,
+      "lidl": 2.89,
+      "auchan": 3.09,
+      "unit": "400g"
+    },
+    "cream_18": {
+      "biedronka": 3.89,
+      "lidl": 3.79,
+      "auchan": 3.99,
+      "unit": "330g"
+    },
+    "milka100": {
+      "biedronka": 5.59,
+      "lidl": 5.49,
+      "auchan": 5.79,
+      "unit": "100g"
+    },
+    "wedel100": {
+      "biedronka": 5.99,
+      "lidl": 5.99,
+      "auchan": 6.19,
+      "unit": "100g"
+    },
+    "chocolate_nuts": {
+      "biedronka": 6.49,
+      "lidl": 6.29,
+      "auchan": 6.19,
+      "unit": "100g"
+    },
+    "haribo85": {
+      "biedronka": 3.38,
+      "lidl": 3.39,
+      "auchan": 3.59,
+      "unit": "85g"
+    },
+    "haribo240": {
+      "biedronka": 7.49,
+      "lidl": 7.49,
+      "auchan": 7.99,
+      "unit": "240g"
+    },
+    "cookies_butter": {
+      "biedronka": 4.99,
+      "lidl": 4.99,
+      "auchan": 5.29,
+      "unit": "200g"
+    },
+    "wafer_bars": {
+      "biedronka": 6.99,
+      "lidl": 6.79,
+      "auchan": 7.19,
+      "unit": "opak."
+    },
+    "ice_cream_tub": {
+      "biedronka": 14.99,
+      "lidl": 14.99,
+      "auchan": 15.99,
+      "unit": "900ml"
+    },
+    "honey_400": {
+      "biedronka": 7.99,
+      "lidl": 8.4,
+      "auchan": 6.59,
+      "unit": "400g"
+    },
+    "poppy_mass_850": {
+      "biedronka": 7.99,
+      "lidl": 8.99,
+      "auchan": 6.98,
+      "unit": "850g"
+    },
+    "pierogi_ruskie": {
+      "biedronka": 7.99,
+      "lidl": 7.99,
+      "auchan": 8.49,
+      "unit": "400g"
+    },
+    "pierogi_meat": {
+      "biedronka": 8.49,
+      "lidl": 8.49,
+      "auchan": 8.99,
+      "unit": "400g"
+    },
+    "pizza_frozen": {
+      "biedronka": 10.99,
+      "lidl": 10.49,
+      "auchan": 11.49,
+      "unit": "szt."
+    },
+    "lasagna_ready": {
+      "biedronka": 11.99,
+      "lidl": 11.49,
+      "auchan": 12.49,
+      "unit": "400g"
+    },
+    "barszcz_1l": {
+      "biedronka": 6.99,
+      "lidl": 7.99,
+      "auchan": 6.98,
+      "unit": "1L"
+    },
+    "zurek_ready": {
+      "biedronka": 6.49,
+      "lidl": 6.49,
+      "auchan": 6.79,
+      "unit": "500ml"
+    },
+    "vifon70": {
+      "biedronka": 2.09,
+      "lidl": 2.19,
+      "auchan": 2.29,
+      "unit": "70g"
+    },
+    "vifonKimchi": {
+      "biedronka": 3.49,
+      "lidl": 3.59,
+      "auchan": 3.69,
+      "unit": "75g"
+    },
+    "amino60": {
+      "biedronka": 2.89,
+      "lidl": 2.99,
+      "auchan": 2.99,
+      "unit": "60g"
+    },
+    "knorr61": {
+      "biedronka": 3.38,
+      "lidl": 3.49,
+      "auchan": 3.59,
+      "unit": "61g"
+    },
+    "nongshim112": {
+      "biedronka": 7.28,
+      "lidl": 7.49,
+      "auchan": 7.69,
+      "unit": "112g"
+    },
+    "tuna_can": {
+      "biedronka": 6.49,
+      "lidl": 6.29,
+      "auchan": 6.89,
+      "unit": "170g"
+    },
+    "hummus": {
+      "biedronka": 6.99,
+      "lidl": 6.79,
+      "auchan": 7.29,
+      "unit": "200g"
+    },
+    "puff_pastry": {
+      "biedronka": 5.49,
+      "lidl": 5.29,
+      "auchan": 5.69,
+      "unit": "275g"
+    }
   },
   "packPrices": {
     "potatoes": 0.99,
