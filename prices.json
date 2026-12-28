@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "categories": {
     "vegetables": [
       "potatoes",
@@ -512,13 +512,5 @@
     "hummus": 6.99,
     "puff_pastry": 5.49
   },
-  "promos": [
-    {
-      "key": "milka100",
-      "store": "biedronka",
-      "promoPrice": 3.79,
-      "rule": "przy zakupie 2 szt.",
-      "validUntil": "2026-12-27"
-    }
-  ]
+  "promos": []
 }
